@@ -1,0 +1,27 @@
+
+---
+
+## 🛑 .gitignore
+
+```gitignore
+# Compiled class files
+bin/
+*.class
+
+# Maven target folder
+target/
+
+# IDE files
+*.iml
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Exported CSV files
+data/*.csv

@@ -1,0 +1,5 @@
+9780134685991,Effective Java,Joshua Bloch,2018,true,,,false,
+9781617294945,Spring in Action,Craig Walls,2020,false,MEM001,2026-01-05,false,
+9781492052205,Fluent Python,Luciano Ramalho,2021,true,,,false,
+15432489786415156481654,overthinking,likitha,2025,true,,,false,
+4564689451354681,vnuihd,skxjcoiaj,2025,true,,,false,
