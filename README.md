@@ -9,24 +9,26 @@ The project demonstrates **object-oriented programming**, **file handling**, and
 
 ## 🗂️ Project Structure
 
+GitHub Structure:
 
 week3-library-system/
 │── src/
-│   ├── main/
-│   │   ├── java/
-│   │   │   └── library/
-│   │   │       ├── Main.java
-│   │   │       ├── Book.java
-│   │   │       ├── Member.java
-│   │   │       ├── Library.java
-│   │   │       └── FileHandler.java
-│   ├── resources/
+│ ├── main/
+│ │ ├── java/
+│ │ │ ├── library/
+│ │ │ │ ├── Main.java
+│ │ │ │ ├── Book.java
+│ │ │ │ ├── Member.java
+│ │ │ │ ├── Library.java
+│ │ │ │ └── FileHandler.java
+│ ├── resources/
 │── data/
-│   ├── books.txt
-│   └── members.txt
+│ ├── books.txt
+│ └── members.txt
 │── README.md
 │── .gitignore
 └── pom.xml
+
 
 
 ---
